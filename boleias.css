@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('images/natureBackground.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #1d3c34;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 2rem;
+}
+
+.info-section {
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+    color: #3a3a3a;
+}
+
+.viagem-card {
+    background-color: #e8f5e9;
+    border: 1px solid #c8e6c9;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.viagem-header {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #1b5e20;
+}
+
+.viagem-detalhes {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.viagem-detalhes p {
+    margin: 5px 0;
+}
+
+.viagem-actions input,
+.viagem-actions button {
+    margin: 0.2rem;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.viagem-actions button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.viagem-actions button:hover {
+    background-color: #1b5e20;
+}
+
+.reserva-lista ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.reserva-lista li {
+    margin-bottom: 0.5rem;
+}
+
+

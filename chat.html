@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoRide - Chat</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/icons.css">
+    <style>
+        .chat-container {
+            display: flex;
+            height: calc(100vh - 60px);
+            background: #f5f5f5;
+        }
+
+        .chat-list {
+            width: 300px;
+            background: white;
+            border-right: 1px solid #ddd;
+            overflow-y: auto;
+        }
+
+        .chat-contact {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .chat-contact:hover {
+            background-color: #f0f0f0;
+        }
+
+        .chat-contact.active {
+            background-color: #e8f5e9;
+        }
+
+        .chat-contact-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .chat-contact-avatar {
+            width: 40px;
+            height: 40px;
+            background: #4CAF50;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        .chat-contact-details {
+            flex: 1;
+        }
+
+        .chat-contact-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .chat-contact-preview {
+            color: #666;
+            font-size: 0.9em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .chat-messages {
+            flex: 1;
+            display: none;
+            flex-direction: column;
+            padding: 20px;
+            background: #e5ddd5;
+        }
+
+        .messages-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px;
+        }
+
+        .message {
+            max-width: 70%;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .message.sent {
+            background: #dcf8c6;
+            margin-left: auto;
+        }
+
+        .message.received {
+            background: white;
+        }
+
+        .message-input {
+            display: flex;
+            padding: 10px;
+            background: white;
+            border-top: 1px solid #ddd;
+        }
+
+        .message-input input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            margin-right: 10px;
+        }
+
+        .message-input button {
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .message-input button:hover {
+            background: #45a049;
+        }
+
+        .no-messages {
+            text-align: center;
+            color: #666;
+            margin-top: 20px;
+        }
+
+        .error-message {
+            color: red;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .no-chats {
+            padding: 15px;
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<div class="w3-bar w3-white w3-border-bottom w3-large">
+    <a href="projeto.php" class="w3-bar-item w3-button w3-text-green">
+        <b><i class="fa fa-car w3-margin-right"></i>EcoRide</b>
+    </a>
+</div>
+
+<!-- Chat Interface -->
+<div class="chat-container">
+    <!-- Contact List -->
+    <div class="chat-list">
+        <!-- Contacts will be loaded here dynamically -->
+    </div>
+
+    <!-- Messages Area -->
+    <div class="chat-messages">
+        <div id="messages-container" class="messages-container">
+            <!-- Messages will be loaded here dynamically -->
+        </div>
+        <div class="message-input">
+            <input type="text" id="message-text" placeholder="Digite sua mensagem...">
+            <button id="send-message" class="w3-button w3-green">Enviar</button>
+        </div>
+    </div>
+</div>
+
+<script src="scripts/chat.js"></script>
+
+</body>
+</html>

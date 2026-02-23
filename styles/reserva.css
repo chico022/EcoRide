@@ -1,0 +1,106 @@
+body {
+    font-family: "Raleway", Arial, sans-serif;
+    background: url('/images/natureBackground.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+.minhas-viagens-container {
+    max-width: 700px;
+    margin: 40px auto 0 auto;
+    background: rgba(255,255,255,0.95);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 64, 0, 0.13);
+    padding: 40px 30px 30px 30px;
+}
+
+/* Estilo d o título */
+.minhas-viagens-container h2 {
+    text-align: center;
+    color: #257b2f;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+/* Estilo do título */
+.viagem-card {
+    background: #f6fff6;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(39, 121, 57, 0.07);
+    margin-bottom: 24px;
+    padding: 24px 20px 18px 20px;
+    transition: box-shadow 0.2s;
+    border-left: 6px solid #28a745;
+}
+
+.viagem-card:hover {
+    box-shadow: 0 6px 18px rgba(39, 121, 57, 0.13);
+}
+
+.viagem-card b {
+    color: #257b2f;
+    font-size: 1.15em;
+}
+
+.viagem-card p {
+    margin: 8px 0 0 0;
+    color: #333;
+}
+
+.avaliacao-form label {
+    font-weight: bold;
+    color: #257b2f;
+    margin-top: 10px;
+    display: block;
+}
+
+.avaliacao-form select,
+.avaliacao-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #c6e0c6;
+    border-radius: 8px;
+    margin-top: 4px;
+    margin-bottom: 12px;
+    font-family: inherit;
+    font-size: 1em;
+    background: #f9fff9;
+}
+
+.avaliacao-form textarea {
+    resize: vertical;
+    min-height: 50px;
+    max-height: 120px;
+}
+
+.avaliacao-form button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 28px;
+    font-size: 1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 8px;
+}
+
+.avaliacao-form button:hover {
+    background-color: #218838;
+}
+
+.avaliacao-info {
+    background: #e8f5e9;
+    border-radius: 8px;
+    padding: 10px 16px;
+    margin-top: 12px;
+    color: #257b2f;
+    font-size: 1em;
+}
+
+.w3-center {
+    text-align: center;
+    color: #257b2f;
+    margin-top: 30px;
+    font-size: 1.1em;
+}

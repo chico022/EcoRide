@@ -1,0 +1,238 @@
+.action {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+  }
+  
+  .action .profile {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  
+  .action .profile img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .action .menu {
+    position: absolute;
+    top: 120px;
+    right: -10px;
+    padding: 10px 20px;
+    background: #fff;
+    width: 200px;
+    box-sizing: 0 5px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    transition: 0.5s;
+    visibility: hidden;
+    opacity: 0;
+  }
+  
+  .action .menu.active {
+    top: 80px;
+    visibility: visible;
+    opacity: 1;
+  }
+  
+  .action .menu::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: 28px;
+    width: 20px;
+    height: 20px;
+    background: #fff;
+    transform: rotate(45deg);
+  }
+  
+  .action .menu h3 {
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px 0;
+    font-weight: 500;
+    color: #555;
+    line-height: 1.5em;
+  }
+  
+  .action .menu h3 span {
+    font-size: 14px;
+    color: #cecece;
+    font-weight: 300;
+  }
+  
+  .action .menu ul li {
+    list-style: none;
+    padding: 16px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+  }
+  
+  .action .menu ul li img {
+    max-width: 20px;
+    margin-right: 10px;
+    opacity: 0.5;
+    transition: 0.5s;
+  }
+  
+  .action .menu ul li:hover img {
+    opacity: 1;
+  }
+  
+  .action .menu ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: 0.5s;
+  }
+  
+  .action .menu ul li:hover a {
+    color: #ff5d94;
+  }
+
+body, h1, h2, h3, h4, h5, h6 {
+    font-family: "Raleway", Arial, sans-serif;
+}
+
+.hero {
+    background: url('../images/natureBackground.jpg') no-repeat center center;
+    background-size: cover;
+    height: 60vh;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.search-box {
+    width: 450px; /* Aumenta a largura */
+    padding: 30px; /* Aumenta o espaço interno */
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.viagem-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Faz com que todos os cartões tenham a mesma altura */
+    padding: 20px; /* Adiciona espaço interno suficiente */
+}
+
+.w3-card {
+    transition: 0.3s;
+}
+
+.w3-row-padding {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px; /* Mantém o alinhamento nas bordas */
+}
+
+.w3-col.m4 {
+    flex: 0 0 calc(33.333% - 30px); /* Ajusta a largura considerando as margens */
+    padding: 15px; /* Adiciona espaço interno */
+    display: flex;
+}
+
+.w3-card {
+    width: 100%;
+    margin: 10px; /* Adiciona margem entre os cartões */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+}
+
+.w3-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* Mantém os cartões alinhados mesmo com conteúdo diferente */
+.w3-container > * {
+    margin-bottom: 10px;
+}
+
+.w3-container > :last-child {
+    margin-bottom: 0;
+}
+
+.w3-container h4 {
+    font-size: 1.2em;
+    color: #2e7d32;
+    margin-bottom: 15px;
+    word-wrap: break-word;
+    hyphens: auto;
+}
+
+.w3-container p {
+    margin: 8px 0;
+    flex-shrink: 0;
+}
+
+.w3-card:hover {
+    transform: scale(1.02); /* Reduzido um pouco o efeito de hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.back-button {
+    background-color: #11e909;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    position: fixed;
+    top: 20px; /* Distância do topo */
+    left: 20px; /* Distância da borda esquerda */
+    z-index: 1000; /* Para garantir que o botão esteja sobre outros elementos */
+}
+
+.back-button:hover {
+    background-color: #11e909; /* Empurra o botão para baixo */
+}
+
+.reservar-btn {
+    width: 100%;
+    margin-top: 0; /* Remove o espaçamento extra acima */
+}
+
+/* Adicione este CSS ao seu arquivo styles.css */
+.w3-dropdown-content {
+  min-width: 200px;
+}
+
+.w3-dropdown-content a {
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.w3-dropdown-content a:hover {
+  background-color: #e8f5e9;
+}
+
+.w3-dropdown-content a i {
+  width: 20px;
+  text-align: center;
+  margin-right: 8px;
+}
